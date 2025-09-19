@@ -61,9 +61,6 @@ flowchart TD
     class FindManifest,StartReassembly subprocess
 ```
 
-## Key Differences Summary:
-
-
 ### **GET Command (Vault → File)**
 - **Input**: File reference in vault manifests
 - **Process**: Find → Read chunks → Decrypt → Decompress → Reassemble
