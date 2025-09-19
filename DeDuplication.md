@@ -80,6 +80,7 @@ Block deduplication often provides higher space savings because it can identify 
 
 In practice, some systems may use a combination of both block and file deduplication to achieve optimal storage efficiency, depending on the characteristics of the data being stored or backed up.
 
+<img width="2560" height="800" alt="image" src="https://github.com/user-attachments/assets/ed5f5e13-dd92-4234-adb3-850990952782" />
 
 
 
