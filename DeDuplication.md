@@ -82,5 +82,7 @@ In practice, some systems may use a combination of both block and file deduplica
 
 <img width="2560" height="800" alt="image" src="https://github.com/user-attachments/assets/ed5f5e13-dd92-4234-adb3-850990952782" />
 
+<img width="675" height="401" alt="image" src="https://github.com/user-attachments/assets/65f71aaa-8758-4248-abdb-16f05a8c5c2b" />
+
 
 
